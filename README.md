@@ -66,7 +66,7 @@ flowchart LR
 | | |
 |---|---|
 | **Debug panel: question and query embedding** ![Query embedding](Screens/Screen%202.png) | **Vector search results** ![Vector search](Screens/Screen%203.png) |
-| **Ingestion trace and chunking** ![Ingestion](Screens/Screen%204.png) | |
+| **Ingestion trace and chunking** ![Ingestion](Screens/Screen%204.png) | **Vector database inspector** ![Vector DB](Screens/Screen%205.png) |
 
 ---
 
