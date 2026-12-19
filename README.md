@@ -6,7 +6,7 @@ No cloud APIs and no API keys. Your documents never leave your machine.
 
 > **In one line:** an agentic RAG system built with Agno 1.x, Ollama (Llama 3.2 + Google's EmbeddingGemma) and LanceDB, with multi-format ingestion and full visibility into every RAG step.
 
-![Home page](Screens/Homepage.png)
+![Home page](Screens/Screen%201.png)
 
 ---
 
@@ -58,6 +58,15 @@ flowchart LR
     H -.->|messages, tool calls, metrics| X[🔬 Debug panel]
     E -.->|distances, schema, rows| X
 ```
+
+---
+
+## 📸 Screenshots
+
+| | |
+|---|---|
+| **Debug panel: question and query embedding** ![Query embedding](Screens/Screen%202.png) | **Vector search results** ![Vector search](Screens/Screen%203.png) |
+| **Ingestion trace and chunking** ![Ingestion](Screens/Screen%204.png) | |
 
 ---
 
